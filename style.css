@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.title{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+@font-face {
+    font-family: nevera;
+    src: url(./fonts/Nevera-Regular.otf);
+}
+.clock{
+    position: fixed;
+    font-family: nevera;
+    bottom: 20px;
+    right: 20px;
+    font-size: 16px;
+    color: wheat;
+    padding: 10px 16px;
+}
