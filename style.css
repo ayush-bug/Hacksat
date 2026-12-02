@@ -1,23 +1,25 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     background-color: black;
 }
 
-.title{
+.title {
     width: 100%;
     display: flex;
     justify-content: center;
 }
+
 @font-face {
     font-family: nevera;
     src: url(./fonts/Nevera-Regular.otf);
 }
-.clock{
+
+.clock {
     position: fixed;
     font-family: nevera;
     bottom: 20px;
@@ -25,4 +27,57 @@ body{
     font-size: 16px;
     color: wheat;
     padding: 10px 16px;
+}
+
+.newuser {
+    width: 400px;
+    height: auto;
+    background-color: rgb(34, 33, 33);
+    border-radius: 0px 0px 20px 20px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid purple;
+}
+
+.newuser h4 {
+    text-align: center;
+}
+
+.input-holder {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#username {
+    border: none;
+    width: 300px;
+    height: 50px;
+    outline: none;
+    border-bottom: 3px solid rgb(212, 22, 212);
+    text-align: center;
+    font-weight: bolder;
+    font-size: large;
+}
+
+.input-holder button {
+    margin: 10px;
+    background: #fbca1f;
+    font-family: monospace;
+    padding: 0.3em 1.3em;
+    font-weight: bold;
+    font-size: 18px;
+    border: 3px solid  #aa00aa;
+    border-radius: 0.4em;
+    box-shadow: 0.1em 0.1em #aa00aa;
+    cursor: pointer;
+}
+.input-holder button:hover{
+     transform: translate(-0.05em, -0.05em);
+     box-shadow: 0.15em 0.15em #aa00aa;
 }

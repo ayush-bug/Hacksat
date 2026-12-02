@@ -12,3 +12,19 @@ function clock() {
 
 setInterval(clock, 1000);
 clock();
+if(localStorage.getItem("olduser")){
+     document.querySelector(".newuser").style.display = "none";
+}
+
+document.getElementById("enter").addEventListener("click",function(){
+  const username = document.getElementById("username");
+    if(username.value === ""){
+        alert("username can't be empty lol");
+    }
+    else{
+         localStorage.setItem("gituser", username.value);
+         localStorage.setItem("olduser","true");
+         window.location.reload();
+         document.querySelector(".newuser").style.display = "none";
+    }
+});
