@@ -28,3 +28,6 @@ document.getElementById("enter").addEventListener("click",function(){
          document.querySelector(".newuser").style.display = "none";
     }
 });
+
+document.getElementById("logo").src = `https://github.com/${localStorage.getItem("gituser")}.png`;
+document.getElementById("gitusername").textContent = localStorage.getItem("gituser");

@@ -81,3 +81,31 @@ body {
      transform: translate(-0.05em, -0.05em);
      box-shadow: 0.15em 0.15em #aa00aa;
 }
+.github-info-card{
+    width: 300px;
+    height: 500px;
+    background-color: #555555;
+    border: 2px solid #aa00aa;
+    border-top: 6px solid #aa00aa;
+    margin: 10px;
+}
+.top-github-logo{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.top-github-logo img{
+    border-radius: 100%;
+    margin: 10px;
+    width: 100px;
+   border: 3px solid #aa00aa;
+}
+
+@font-face {
+    font-family:technos;
+    src: url(./fonts/Technos.otf);
+}
+#gitusername{
+    font-family:technos;
+    color: #370437;
+}
