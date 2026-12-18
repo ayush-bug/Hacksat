@@ -29,5 +29,31 @@ document.getElementById("enter").addEventListener("click",function(){
     }
 });
 
-document.getElementById("logo").src = `https://github.com/${localStorage.getItem("gituser")}.png`;
-document.getElementById("gitusername").textContent = localStorage.getItem("gituser");
+
+const gitname = localStorage.getItem("gituser");
+async function getUserInfo() {
+    try{
+        const response = await fetch(
+            `https://api.github.com/users/${gitname}`
+        );
+       if (!response.ok) {
+    const error = await response.json();
+
+    console.log("GitHub API Error:", error);
+    throw new Error(error.message);
+}
+       const user = await response.json();
+       document.getElementById("logo").src = user.avatar_url;
+       document.getElementById("gitusername").textContent = user.login;
+       document.getElementById("fullname").textContent = user.name;
+       document.getElementById("bio").textContent = user.bio;
+       document.getElementById("repos").textContent = user.public_repos;
+       document.getElementById("follower").textContent = user.followers;
+       document.getElementById("location").textContent = user.location;
+
+    } catch(error){
+        console.error(error);
+}
+};
+
+getUserInfo();
