@@ -34,7 +34,7 @@ const gitname = localStorage.getItem("gituser");
 async function getUserInfo() {
     try{
         const response = await fetch(
-            `https://api.github.com/users/${gitname}`
+         //   `https://api.github.com/users/${gitname}`
         );
        if (!response.ok) {
     const error = await response.json();
@@ -57,3 +57,44 @@ async function getUserInfo() {
 };
 
 getUserInfo();
+
+function issData(){
+   
+     fetch("https://api.wheretheiss.at/v1/satellites/25544")
+
+    .then(response => response.json())
+
+    .then(data => {
+
+    document.getElementById("iss-data").innerHTML = `
+    <p class="iss"><strong>Name: </strong>${data.name}</p>
+    <p class="iss"><strong>Latitude:</strong> ${data.latitude.toFixed(2)}°</p>
+
+    <p class="iss"><strong>Longitude:</strong> ${data.longitude.toFixed(2)}°</p>
+
+    <p class="iss"><strong>Altitude:</strong> ${data.altitude.toFixed(2)} km</p>
+
+    <p class="iss"><strong>Velocity:</strong> ${Math.round(data.velocity)} km/h</p>
+    <p class="iss"><strong>Units : </strong>${data.units}</p>
+
+    <p class="iss"><strong>Visibility:</strong> ${data.visibility}</p>
+
+    <p class="iss"><strong>Timestamp:</strong> ${new Date(data.timestamp * 1000).toLocaleTimeString()}</p>
+
+    `;
+
+    })
+
+    .catch(err => {
+
+    document.getElementById("iss-data").innerHTML =
+    "Unable to load NASA DATA.";
+
+    console.log(err);
+
+    });
+
+
+}
+issData();
+   setInterval(issData, 1000);

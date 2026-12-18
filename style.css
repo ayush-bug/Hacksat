@@ -82,7 +82,12 @@ body {
     transform: translate(-0.05em, -0.05em);
     box-shadow: 0.15em 0.15em #aa00aa;
 }
-
+.contain-main{
+width: 100%;
+display: flex;
+flex-direction: row;
+gap: 30px;
+}
 .github-info-card {
     width: 300px;
     height: 500px;
@@ -157,7 +162,7 @@ background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/s
     margin: 25px 0;
     padding: 18px 12px;
 
-    background: rgba(160, 32, 240, 0.07);
+    background: rgba(160, 32, 240, 0.81);
     border: 2px solid #a020f0;
     border-radius: 12px;
 
@@ -190,4 +195,60 @@ background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/s
     font-weight: 800;
     margin: 0;
     text-shadow: 0 0 8px rgba(176, 38, 255, 0.5);
+}
+
+.live-iss-card{
+    width: 400px;
+    height: 500px;
+    background-color: #1f86fb;
+    margin: 10px;
+     border: 2px solid #aa00aa;
+    border-top: 6px solid #aa00aa;
+}
+@font-face {
+    font-family: nitro;
+    src: url(./fonts/NitroEagle-KVP1W.ttf);
+}
+.live-iss-card .head{
+    text-align: center;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    font-family: nitro;
+}
+#iss-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+@font-face {
+    font-family: elon;
+    src: url(./fonts/ElonsRegular-9Mw6n.ttf);
+}
+.iss {
+  width: 80%;
+  margin-left: 10px;
+  border: 2px solid #000;
+  background: #f5fbff;
+  box-shadow: 6px 6px 0 #000;
+  font-family: "elon", monospace;
+  padding: 10px;
+  background: #ffffff;
+  transition: 0.3s;
+}
+
+.iss:hover {
+  transform: translateX(6px);
+  background: #eef6ff;
+}
+@font-face {
+    font-family: cynosure;
+    src: url(./fonts/CynosureStraight-4nMJ4.ttf);
+}
+.iss strong {
+  display: inline-block;
+  width: 100px;
+  color: #aa00aa;
+  font-size: 15px;
+  font-family:'Courier New', Courier, monospace;
 }
