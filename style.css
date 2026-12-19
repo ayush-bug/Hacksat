@@ -89,7 +89,7 @@ flex-direction: row;
 gap: 30px;
 }
 .github-info-card {
-    width: 300px;
+    width: 30%;
     height: 500px;
     background-color: #000000;
     background-color: #DFDBE5;
@@ -198,7 +198,7 @@ background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/s
 }
 
 .live-iss-card{
-    width: 400px;
+    width: 40%;
     height: 500px;
     background-color: #1f86fb;
     margin: 10px;
@@ -251,4 +251,70 @@ background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/s
   color: #aa00aa;
   font-size: 15px;
   font-family:'Courier New', Courier, monospace;
+}
+.terminal-card{
+    clip-path: polygon(100% 0%, 0% 0%, 0% 63.95%, 0% 100%, 58.59% 100%, 69.12% 81.68%, 100% 81.68%);
+background-color: #272727;
+border: 2px solid #aa00aa;
+width: 60%;
+height: 500px;
+margin: 10px;
+padding: 12px;
+box-sizing: border-box;
+}
+.terminal-screen{
+    background: #07110f;
+    color: #47ebbf;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom:12px ;
+    border-bottom: 1px solid #235e4d;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #47ebbf;
+}
+#terminal-output{
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+#terminal-output p{
+    margin: 5px 0;
+}
+#terminal-form{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #235e4d;
+    padding-top: 15px;
+}
+
+#terminal-form{
+color: #47ebbf;
+font-size: 13px;
+white-space: nowrap;
+}
+#terminal-input{
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-family: inherit;
+    width: 100%;
+    caret-color: #47ebbf;
+}
+#terminal-input::placeholder {
+    color: #47766a;
 }

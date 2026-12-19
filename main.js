@@ -34,7 +34,7 @@ const gitname = localStorage.getItem("gituser");
 async function getUserInfo() {
     try{
         const response = await fetch(
-         //   `https://api.github.com/users/${gitname}`
+            `https://api.github.com/users/${gitname}`
         );
        if (!response.ok) {
     const error = await response.json();
