@@ -39,6 +39,7 @@ body {
     left: 50%;
     transform: translateX(-50%);
     border: 2px solid purple;
+    z-index: 9999;
 }
 
 .newuser h4 {
