@@ -39,6 +39,9 @@ GITHUB REST API TO GET USER LIVE DATA
 
 ISS LIVE LOCATION API : `https://wheretheiss.at/w/developer`
 
+SVG BACKGROUND FROM (github profile card bg) : `https://fffuel.co/`
+
+CLIP PATH GENERATED FROM ( used in terminal card): `https://www.cssportal.com/css-clip-path-generator/`
 
 # future update from 0.0.2 
  - more satellite data 
